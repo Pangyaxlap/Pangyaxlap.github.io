@@ -26,12 +26,13 @@ iframe{position:fixed;left:0;top:0;border:0;width:100%;height:100vh;height:100dv
 <div class="by">by เสววววว</div>
 <p>ตัวช่วยคิดแรงและแนวเล็ง · รุ่นทดลอง</p>
 <button type="button" id="go">เข้าใช้งาน</button>
-<small>ทดลองใช้ได้ถึงเที่ยงคืนวันที่ 31 ธ.ค. 2026</small>
+<small>ใช้ฟรีถึง 31 ธ.ค. 2026 · หลังจากนั้นใช้คีย์</small>
 </div>
 <script>
 document.getElementById('go').onclick=function(){
 var f=document.createElement('iframe');
-f.src="https://script.google.com/macros/s/AKfycbwjaKVDtQLVZBvYymRO5-jN0Gp9VGDDEMhs338JbjzHXsEB65NNvDj-WZ1WEKI78Die/exec";
+var m=location.search.match(/[?&]key=([A-Za-z0-9-]{5,40})/);
+f.src="https://script.google.com/macros/s/AKfycbwjaKVDtQLVZBvYymRO5-jN0Gp9VGDDEMhs338JbjzHXsEB65NNvDj-WZ1WEKI78Die/exec"+(m?"?key="+m[1]:"");
 f.title='Pangya XLAP PRO'; f.allow='clipboard-write; vibrate';
 document.getElementById('home').remove();
 document.body.style.overflow='hidden';
