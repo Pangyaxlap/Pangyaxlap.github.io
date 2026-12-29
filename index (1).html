@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Pangya XLAP PRO</title>
+<style>
+html,body{margin:0;background:#040a18;color:#fff;font-family:system-ui,sans-serif}
+#home{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:radial-gradient(circle at 50% 30%,#14264a,#040a18 75%);text-align:center}
+.orb{width:150px;height:150px;border-radius:50%;position:relative;overflow:hidden;border:3px solid #35e0f5;box-shadow:0 0 30px #35e0f599;background:#061026}
+.orb i{position:absolute;left:-75%;top:45%;width:250%;height:250%;border-radius:43%;background:#1673d6cc;animation:spin 7s linear infinite}
+.orb i+i{top:49%;background:#0a3f8fcc;animation-duration:10s}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{margin:0;font-size:32px;letter-spacing:1px}
+.by{margin-top:-12px;font-size:18px;font-weight:700;color:#35e0f5;text-shadow:0 0 12px #35e0f5aa}
+p{margin:0;color:#9fb4d8;font-size:14px}
+button{width:100%;max-width:280px;padding:15px 0;border:0;border-radius:999px;background:linear-gradient(90deg,#35e0f5,#5b7cff);color:#04122e;font-size:18px;font-weight:800;box-shadow:0 6px 24px #35e0f555}
+small{color:#64748b}
+iframe{position:fixed;left:0;top:0;border:0;width:100%;height:100vh;height:100dvh}
+</style>
+</head>
+<body>
+<div id="home">
+<div class="orb"><i></i><i></i></div>
+<h1>Pangya Cals</h1>
+<div class="by">by เสววววว</div>
+<p>ตัวช่วยคิดแรงและแนวเล็ง · รุ่นทดลอง</p>
+<button type="button" id="go">เข้าใช้งาน</button>
+<small>ทดลองใช้ได้ถึงเที่ยงคืนวันที่ 31 ธ.ค. 2026</small>
+</div>
+<script>
+document.getElementById('go').onclick=function(){
+var f=document.createElement('iframe');
+f.src="https://script.google.com/macros/s/AKfycbwjaKVDtQLVZBvYymRO5-jN0Gp9VGDDEMhs338JbjzHXsEB65NNvDj-WZ1WEKI78Die/exec";
+f.title='Pangya XLAP PRO'; f.allow='clipboard-write; vibrate';
+document.getElementById('home').remove();
+document.body.style.overflow='hidden';
+document.body.appendChild(f);
+};
+</script>
+</body>
+</html>
